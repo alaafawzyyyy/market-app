@@ -1,5 +1,11 @@
+import { Product } from "./components";
+
 function App() {
-  return <div>hi</div>;
+  return (
+    <div>
+      <Product />
+    </div>
+  );
 }
 
 export default App;
