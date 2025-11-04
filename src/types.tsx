@@ -11,7 +11,6 @@ export interface Props {
   product: productType;
   state: StateType;
   dispatch: React.Dispatch<ActionType>;
-  item: productType;
 }
 
 export interface CartItemProps {

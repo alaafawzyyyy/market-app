@@ -31,7 +31,7 @@ const Cart = ({ state, dispatch }: CartItemProps) => {
   };
 
   return (
-    <div className="cart-container" border-green>
+    <div className="cart-container">
       <div className="cart-heading">
         <div>
           <img
