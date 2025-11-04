@@ -1,9 +1,15 @@
-import { Product } from "./components";
+import { Product, Cart } from "./components";
+import "./index.css";
 
 function App() {
   return (
-    <div>
-      <Product />
+    <div className="app-container">
+      <div>
+        <Product />
+      </div>
+      <div>
+        <Cart />
+      </div>
     </div>
   );
 }

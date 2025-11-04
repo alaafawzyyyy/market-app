@@ -13,7 +13,9 @@ const Item = ({ product }: itemProps) => {
           <strong>{title}</strong>
         </div>
         <div className="item-details">
-          <div>Price: {price}</div>
+          <div>
+            Price: <strong>{price}</strong>
+          </div>
           <div>Qty: 1</div>
         </div>
       </div>
