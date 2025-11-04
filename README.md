@@ -1,73 +1,83 @@
-# React + TypeScript + Vite
+# Market App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Market App is a simple shopping cart web application built with React, TypeScript, and Vite.
+It demonstrates how to manage complex state using the useReducer hook with TypeScript for better structure and safety.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Display a list of available products
+- Add and remove products from the cart
+- Increase and decrease product quantities
+- Centralized state management with useReducer
+- Fully typed with TypeScript
+- Fast development environment using Vite
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (functional components + hooks)
+- TypeScript
+- Vite
+- CSS
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clone the repository
+   ```bash
+   git clone https://github.com/alaafawzyyyy/market-app.git
+   ```
+2. Navigate to project directory
+   ```bash
+   cd market-app
+   ```
+3. Install dependencies
+   ```bash
+   npm install
+   ```
+4. Start development server
+   ```bash
+   npm run dev
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Project structure
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+````bash
+## 📁 Project Structure
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+```bash
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+src/
+├── assets/
+├── components/
+│   ├── Cart/
+│   │   ├── index.tsx
+│   │   └── style.css
+│   │
+│   ├── CartItem/
+│   │   ├── index.tsx
+│   │   └── style.css
+│   │
+│   ├── Item/
+│   │   ├── index.tsx
+│   │   └── style.css
+│   │
+│   └── Product/
+│       ├── index.tsx
+│       └── style.css
+│
+├── reducers/
+│   ├── index.tsx
+│   └── product.tsx
+│
+├── App.tsx
+├── index.css
+├── main.tsx
+└── types.tsx
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+````
+
+## Contact
+
+Created by Alaa Fawzy
+Feel free to connect via [GitHub](https://github.com/alaafawzyyyy)
+for questions or suggestions.
