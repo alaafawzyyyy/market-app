@@ -1,4 +1,4 @@
-.item-conteiner {
+.item-container {
   width: 30%;
   margin: 1%;
   display: flex;
@@ -7,7 +7,7 @@
   border-radius: 0.2rem;
 }
 
-.item-thumnail {
+.item-thumbnail {
   height: 14rem;
 }
 
@@ -29,4 +29,28 @@
   flex-direction: row;
   justify-content: space-around;
   padding: 5% 0%;
+}
+
+.item-button-div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.item-button-success {
+  width: 95%;
+  border-radius: 0.3rem;
+  background-color: green;
+  color: white;
+  padding: 2% 0%;
+  cursor: pointer;
+}
+
+.item-button-remove {
+  width: 95%;
+  border-radius: 0.3rem;
+  background-color: red;
+  color: white;
+  padding: 2% 0%;
+  cursor: pointer;
 }

@@ -1,17 +1,26 @@
+import { useReducer } from "react";
 import { Product, Cart } from "./components";
 import "./index.css";
+import type { StateType } from "./types";
+import { productReducer } from "./reducers";
 
-function App() {
+const App = () => {
+  const initialState: StateType = {
+    products: [],
+    cart: [],
+  };
+
+  const [state, dispatch] = useReducer(productReducer, initialState);
   return (
     <div className="app-container">
       <div>
-        <Product />
+        <Product state={state} dispatch={dispatch} />
       </div>
       <div>
-        <Cart />
+        <Cart state={state} dispatch={dispatch} />
       </div>
     </div>
   );
-}
+};
 
 export default App;

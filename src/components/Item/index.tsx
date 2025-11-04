@@ -1,10 +1,29 @@
-import type { itemProps } from "../../types";
+import type { Props } from "../../types";
 import "./style.css";
 
-const Item = ({ product }: itemProps) => {
-  const { title, price, thumbnail } = product;
+const Item = ({ product, state, dispatch }: Props) => {
+  const { title, price, thumbnail, id } = product;
+  const { cart, products } = state;
+  const isPresentInCart = cart.some((item) => item.id === id);
+
+  const handleAdd = (id: number) => {
+    const product = products.find((item) => item.id === id);
+    if (!product) return;
+    dispatch({
+      type: "ADD_TO_CART",
+      payload: product,
+    });
+  };
+
+  const handleRemove = (id: number) => {
+    dispatch({
+      type: "REMOVE_FROM_CART",
+      payload: id,
+    });
+  };
+
   return (
-    <div className="item-conteiner">
+    <div className="item-container">
       <div className="item-thumbnail">
         <img src={thumbnail} alt={title} className="img-thumbnail"></img>
       </div>
@@ -14,11 +33,27 @@ const Item = ({ product }: itemProps) => {
         </div>
         <div className="item-details">
           <div>
-            Price: <strong>{price}</strong>
+            Price : <strong>{price}</strong>
           </div>
-          <div>Qty: 1</div>
+          <div>Qty : 1</div>
         </div>
       </div>
+      {isPresentInCart ? (
+        <div className="item-button-div">
+          <button
+            className="item-button-remove"
+            onClick={() => handleRemove(id)}
+          >
+            Remove from cart{" "}
+          </button>
+        </div>
+      ) : (
+        <div className="item-button-div">
+          <button className="item-button-success" onClick={() => handleAdd(id)}>
+            Add to cart
+          </button>
+        </div>
+      )}
     </div>
   );
 };
