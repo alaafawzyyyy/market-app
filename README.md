@@ -19,6 +19,12 @@ It demonstrates how to manage complex state using the useReducer hook with TypeS
 - Vite
 - CSS
 
+## screenshots
+
+![market home page](./src/assets/app1.png)
+
+![adding to cart](./src/assets/app2.png)
+
 ## Getting Started
 
 1. Clone the repository
