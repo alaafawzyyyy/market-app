@@ -21,9 +21,25 @@ It demonstrates how to manage complex state using the useReducer hook with TypeS
 
 ## screenshots
 
-![market home page](./src/assets/app1.png)
+![home Page](./src/assets/homePage.png)
 
-![adding to cart](./src/assets/app2.png)
+![latest Collection](./src/assets/latestCollection.png)
+
+![footer](./src/assets/footer.png)
+
+![collection](./src/assets/collection.png)
+
+![filter & sort](./src/assets/filter.png)
+
+![filter & sort](./src/assets/sort.png)
+
+![search](./src/assets/search.png)
+
+![details](./src/assets/details.png)
+
+![size](./src/assets/size.png)
+
+![descriptio](./src/assets/description.png)
 
 ## Getting Started
 
